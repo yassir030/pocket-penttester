@@ -24,7 +24,7 @@ jobs:
           target: esp32s3
           command: >-
             idf.py build &&
-            idf.py merge-bin -o build/merged-factory.bin
+            idf.py merge-bin -o merged-factory.bin
 
       - name: Upload firmware artifacts
         uses: actions/upload-artifact@v4
