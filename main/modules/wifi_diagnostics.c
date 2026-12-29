@@ -1,5 +1,6 @@
 #include "wifi_diagnostics.h"
 
+#include <stdbool.h>
 #include <inttypes.h>
 #include <string.h>
 
